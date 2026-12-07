@@ -1,3 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    background-color: #303030;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 45px;
+    display: block;
+}
+
+header .search-icon {
+    width: 22px;
+    cursor: pointer;
+}
+
+.hero {
+    background-image: url('../assets/images/background.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 65px 40px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 72px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #e0e0e0;
+    margin-bottom: 28px;
+}
+
+.btn-register {
+    display: inline-block;
+    background-color: #ff6309;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 12px 48px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+}
+
 .dance-tour {
     background-color: #ff6309;
     color: #ffffff;
@@ -59,4 +133,79 @@
     font-size: 15px;
     line-height: 1.5;
     color: #e0e0e0;
+}
+
+.pricing {
+    background-color: #303030;
+    color: #ffffff;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.pricing-intro {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #e0e0e0;
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    width: 300px;
+    background-color: #ff6309;
+    padding: 35px 25px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+}
+
+.badge-icon {
+    width: 65px;
+    display: block;
+}
+
+.pricing-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.pricing-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+.price-btn {
+    width: 100%;
+    background-color: #303030;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 0;
+    border-radius: 4px;
+    margin-top: auto;
 }
