@@ -209,3 +209,39 @@ header .search-icon {
     border-radius: 4px;
     margin-top: auto;
 }
+.hero-content h1,
+.dance-tour h2,
+.pricing h2,
+.card-info h3,
+.pricing-card h3,
+.btn-register,
+.price-btn {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.btn-register,
+.price-btn {
+    cursor: pointer;
+    transition: opacity 0.25s ease, background-color 0.25s ease;
+}
+.btn-register:hover {
+    opacity: 0.85;
+    background-color: #e8631c;
+}
+.price-btn:hover {
+    opacity: 0.85;
+    background-color: #1f1f1f;
+}
+footer {
+    background-color: #ff6309;
+    color: #ffffff;
+    padding: 22px 20px;
+    text-align: center;
+}
+
+footer p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+}
